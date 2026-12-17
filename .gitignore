@@ -1,0 +1,46 @@
+# ------------------------------------------------------------------
+# DATOS: nunca se suben al repositorio (informacion de pacientes)
+# ------------------------------------------------------------------
+datos/*
+!datos/README.md
+
+# Archivos de secuenciacion y conteos, en cualquier carpeta
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.counts.genes
+*.zip
+
+# Datos clinicos y de rasgos por paciente
+*clinica*
+*rasgos*
+
+# Hojas de calculo, excepto el material suplementario agregado
+*.xlsx
+*.xls
+!material_suplementario/*.xlsx
+
+# ------------------------------------------------------------------
+# RESULTADOS generados por los scripts (se regeneran al ejecutarlos;
+# contienen matrices de expresion por muestra)
+# ------------------------------------------------------------------
+Resultados_expresion_diferencial/
+Resultados_WGCNA/
+*.rds
+*.RData
+TOM*
+log_*.txt
+
+# ------------------------------------------------------------------
+# Archivos de R, RStudio y del sistema
+# ------------------------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Rproj.user/
+*.Rproj
+.DS_Store
+Thumbs.db
